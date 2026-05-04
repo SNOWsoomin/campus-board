@@ -44,4 +44,4 @@
 |IDE|Visual Studio Code|
 
 ### 구현 화면
-추후 화면 녹화 영상 링크 첨부 예정
+[프론트엔드 구현 영상](https://youtu.be/dEjbzliAZzo)
